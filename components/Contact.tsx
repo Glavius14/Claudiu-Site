@@ -21,7 +21,8 @@ const Contact: React.FC = () => {
     }, []);
 
     const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
-        if (!cardRef.current) return;
+        // Disable tilt effect on mobile
+        if (isMobile || !cardRef.current) return;
 
         const card = cardRef.current;
         const rect = card.getBoundingClientRect();
@@ -38,7 +39,7 @@ const Contact: React.FC = () => {
     };
 
     const handleMouseLeave = () => {
-        if (!cardRef.current) return;
+        if (isMobile || !cardRef.current) return;
         cardRef.current.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
     };
 

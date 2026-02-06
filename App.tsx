@@ -35,6 +35,10 @@ const App: React.FC = () => {
     const onMouseMove = (e: MouseEvent) => {
       cursorRef.current = { x: e.clientX, y: e.clientY };
 
+      // Disable tilt effect on mobile/touch devices
+      const isMobile = window.matchMedia('(max-width: 768px)').matches || 'ontouchstart' in window;
+      if (isMobile) return;
+
       const tilts = document.querySelectorAll('.tilt-card');
       tilts.forEach(card => {
         const rect = card.getBoundingClientRect();
