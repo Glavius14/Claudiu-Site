@@ -3,12 +3,12 @@ import React, { useState, useEffect, useRef } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
-import Gallery from './components/Gallery';
+import MasonryGallery from './components/MasonryGallery';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import Lightbox from './components/Lightbox';
 import { Photo } from './types';
-import { ALBUMS } from './constants';
+import { ALBUMS, ALL_PHOTOS } from './constants';
 
 const App: React.FC = () => {
   const [selectedPhoto, setSelectedPhoto] = useState<Photo | null>(null);
@@ -102,10 +102,6 @@ const App: React.FC = () => {
   }, [currentView]);
 
   const handlePhotoClick = (photo: Photo) => setSelectedPhoto(photo);
-  const handleSelectAlbum = (albumId: string) => {
-    setCurrentView({ type: 'album', id: albumId });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  };
 
   const handleNavigate = (sectionId: string = 'home') => {
     // 1. Fade Out
@@ -151,13 +147,18 @@ const App: React.FC = () => {
           <>
             <Hero />
             <About />
-            <Gallery onSelectAlbum={handleSelectAlbum} />
+            <MasonryGallery photos={ALL_PHOTOS} onPhotoClick={handlePhotoClick} />
             <Contact />
           </>
         )}
       </main>
       <Footer />
-      <Lightbox photo={selectedPhoto} onClose={() => setSelectedPhoto(null)} />
+      <Lightbox
+        photo={selectedPhoto}
+        allPhotos={ALL_PHOTOS}
+        onClose={() => setSelectedPhoto(null)}
+        onNavigate={(photo) => setSelectedPhoto(photo)}
+      />
     </div>
   );
 };

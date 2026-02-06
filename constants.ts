@@ -58,11 +58,26 @@ export const ALBUMS: Album[] = [
   }
 ];
 
+
 export const STANDALONE_PHOTOS: Photo[] = [
-  { id: "s1", url: "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&q=80&w=1000", title: "Parisian Nightfall", category: "Personal Pieces", date: "11.08.24" },
-  { id: "s2", url: "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&q=80&w=1000", title: "Mist Over Tatras", category: "Visual Journal", date: "04.09.24" },
-  { id: "s3", url: "https://images.unsplash.com/photo-1490730141103-6cac27aaab94?auto=format&fit=crop&q=80&w=1000", title: "Ethereal Flame", category: "Artistic Series", date: "15.02.24" },
-  { id: "s4", url: "https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?auto=format&fit=crop&q=80&w=1000", title: "Nature's Geometry", category: "Botanical Study", date: "20.05.24" },
-  { id: "s5", url: "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&q=80&w=1000", title: "Sunlight Forest", category: "Atmosphere", date: "01.07.24" },
-  { id: "s6", url: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&q=80&w=1000", title: "Alpine Serenity", category: "Landscape", date: "30.09.24" },
+  { id: "p1", url: "/images/_MG_8993.jpg", title: "Golden Hour Portrait", category: "Portrait Series", date: "06.02.26" },
+  { id: "p2", url: "/images/_MG_9089.jpg", title: "Urban Elegance", category: "Fashion Editorial", date: "06.02.26" },
+  { id: "p3", url: "/images/_MG_9098.jpg", title: "Natural Light Study", category: "Portrait Collection", date: "06.02.26" },
+  { id: "p4", url: "/images/_MG_9113.jpg", title: "Minimalist Aesthetic", category: "Fine Art", date: "06.02.26" },
+  { id: "p5", url: "/images/_MG_9162.jpg", title: "Timeless Moment", category: "Portrait Series", date: "06.02.26" },
+  { id: "p6", url: "/images/_MG_9219.jpg", title: "Contemporary Vision", category: "Editorial", date: "06.02.26" },
+  { id: "p7", url: "/images/_MG_9336.jpg", title: "Authentic Expression", category: "Portrait Study", date: "06.02.26" },
+  { id: "p8", url: "/images/_MG_9353.jpg", title: "Light and Shadow", category: "Fine Art Series", date: "06.02.26" },
+  { id: "p9", url: "/images/_MG_9357.jpg", title: "Candid Moment", category: "Documentary", date: "06.02.26" },
+  { id: "p10", url: "/images/_MG_9372.jpg", title: "Refined Elegance", category: "Fashion", date: "06.02.26" },
+  { id: "p11", url: "/images/_MG_9373.jpg", title: "Modern Portrait", category: "Editorial Series", date: "06.02.26" },
+  { id: "p12", url: "/images/_MG_9480.jpg", title: "Artistic Vision", category: "Fine Art", date: "06.02.26" },
+  { id: "p13", url: "/images/_MG_9610.jpg", title: "Sophisticated Style", category: "Fashion Editorial", date: "06.02.26" },
+  { id: "p14", url: "/images/_MG_9736.jpg", title: "Natural Beauty", category: "Portrait Collection", date: "06.02.26" },
+  { id: "p15", url: "/images/_MG_9769.jpg", title: "Captured Essence", category: "Portrait Series", date: "06.02.26" },
+  { id: "p16", url: "/images/_MG_9804.jpg", title: "Timeless Grace", category: "Fine Art Portrait", date: "06.02.26" },
+  { id: "p17", url: "/images/_MG_9913.jpg", title: "Serene Moment", category: "Portrait Series", date: "06.02.26" },
 ];
+
+// Combined array of all photos for masonry gallery
+export const ALL_PHOTOS: Photo[] = STANDALONE_PHOTOS;

@@ -19,18 +19,6 @@ const Footer: React.FC = () => {
           </div>
         </div>
 
-        <div className="flex space-x-12 mb-16">
-          <a href="#" className="text-[10px] uppercase tracking-[0.4em] font-bold hover:text-white transition-colors duration-500">
-            Instagram
-          </a>
-          <a href="https://wa.me/1234567890" className="text-[10px] uppercase tracking-[0.4em] font-bold hover:text-white transition-colors duration-500">
-            WhatsApp
-          </a>
-          <a href="mailto:hello@stillmoments.com" className="text-[10px] uppercase tracking-[0.4em] font-bold hover:text-white transition-colors duration-500">
-            Email
-          </a>
-        </div>
-
         <div className="w-full h-px bg-white/5 mb-12" />
 
         <div className="flex flex-col md:flex-row justify-between items-center w-full gap-8">

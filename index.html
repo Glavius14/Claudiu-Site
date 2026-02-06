@@ -11,6 +11,12 @@
     <meta property="og:title" content="STILL MOMENTS | Photography by Claudiu">
     <meta property="og:description" content="Professional photography portfolio. Fashion, portraits, and fine art.">
     <meta property="og:type" content="website">
+
+    <!-- Security Meta Tags -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -23,7 +29,6 @@
             background-color: #0d0d0d;
             color: #fafaf9;
             overflow-x: hidden;
-            cursor: none;
         }
 
         h1,
@@ -99,24 +104,11 @@
         }
 
         #custom-cursor {
-            width: 6px;
-            height: 6px;
-            background: #fff;
-            border-radius: 50%;
-            position: fixed;
-            pointer-events: none;
-            z-index: 10000;
+            display: none;
         }
 
         #custom-cursor-outline {
-            width: 34px;
-            height: 34px;
-            border: 1px solid rgba(255, 255, 255, 0.3);
-            border-radius: 50%;
-            position: fixed;
-            pointer-events: none;
-            z-index: 9999;
-            transition: transform 0.1s ease-out, width 0.3s, height 0.3s;
+            display: none;
         }
 
         .no-scrollbar::-webkit-scrollbar {

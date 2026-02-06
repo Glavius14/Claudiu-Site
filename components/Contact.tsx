@@ -1,9 +1,24 @@
 
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 
 const Contact: React.FC = () => {
     const cardRef = React.useRef<HTMLDivElement>(null);
     const [isCopied, setIsCopied] = useState(false);
+    const [isMobile, setIsMobile] = useState(false);
+
+    // Detect mobile device
+    useEffect(() => {
+        const checkMobile = () => {
+            // Check for touch device and small screen width
+            const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+            const isSmallScreen = window.matchMedia('(max-width: 768px)').matches;
+            setIsMobile(isTouchDevice && isSmallScreen);
+        };
+
+        checkMobile();
+        window.addEventListener('resize', checkMobile);
+        return () => window.removeEventListener('resize', checkMobile);
+    }, []);
 
     const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
         if (!cardRef.current) return;
@@ -25,6 +40,20 @@ const Contact: React.FC = () => {
     const handleMouseLeave = () => {
         if (!cardRef.current) return;
         cardRef.current.style.transform = `perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)`;
+    };
+
+    const handleEmailClick = () => {
+        if (isMobile) {
+            // On mobile, open email client directly
+            window.location.href = 'mailto:goianclaudiu4@gmail.com';
+        } else {
+            // On desktop, copy to clipboard
+            navigator.clipboard.writeText('goianclaudiu4@gmail.com');
+            setIsCopied(true);
+            setTimeout(() => {
+                setIsCopied(false);
+            }, 2000);
+        }
     };
 
     return (
@@ -53,17 +82,11 @@ const Contact: React.FC = () => {
                             <div className="group/item flex flex-col space-y-4 items-center transform transition-transform duration-500 hover:scale-105" style={{ transform: 'translateZ(20px)' }}>
                                 <span className="text-stone-800 text-[8px] mono tracking-[0.5em] uppercase font-black">Electronic Mail</span>
                                 <button
-                                    onClick={() => {
-                                        navigator.clipboard.writeText('goianclaudiu4@gmail.com');
-                                        setIsCopied(true);
-                                        setTimeout(() => {
-                                            setIsCopied(false);
-                                        }, 2000);
-                                    }}
+                                    onClick={handleEmailClick}
                                     className={`text-xl md:text-2xl tracking-tighter transition-all font-light border-b border-transparent hover:border-white/20 pb-1 uppercase ${isCopied ? 'text-stone-500' : 'text-stone-200 hover:text-white'
                                         }`}
                                 >
-                                    <span>{isCopied ? 'COPIED TO CLIPBOARD' : 'GOIANCLAUDIU4@GMAIL.COM'}</span>
+                                    <span>{isCopied && !isMobile ? 'COPIED TO CLIPBOARD' : 'GOIANCLAUDIU4@GMAIL.COM'}</span>
                                 </button>
                             </div>
 
