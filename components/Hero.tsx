@@ -4,44 +4,49 @@ import { HERO_SLIDES } from '../constants';
 
 const Hero: React.FC = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
-  const [scrollY, setScrollY] = useState(0);
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
-  const containerRef = useRef<HTMLDivElement>(null);
+  const rafRef = useRef<number>();
 
   useEffect(() => {
     const timer = setInterval(() => {
       setCurrentSlide((prev) => (prev + 1) % HERO_SLIDES.length);
     }, 6000);
 
-    const handleScroll = () => setScrollY(window.scrollY);
+    // RAF-throttled mouse handler for smooth parallax
+    let ticking = false;
     const handleMouseMove = (e: MouseEvent) => {
-      setMousePos({
-        x: (e.clientX / window.innerWidth - 0.5) * 40,
-        y: (e.clientY / window.innerHeight - 0.5) * 40
-      });
+      if (!ticking) {
+        rafRef.current = requestAnimationFrame(() => {
+          setMousePos({
+            x: (e.clientX / window.innerWidth - 0.5) * 30,
+            y: (e.clientY / window.innerHeight - 0.5) * 30
+          });
+          ticking = false;
+        });
+        ticking = true;
+      }
     };
 
-    window.addEventListener('scroll', handleScroll);
-    window.addEventListener('mousemove', handleMouseMove);
+    window.addEventListener('mousemove', handleMouseMove, { passive: true });
     return () => {
       clearInterval(timer);
-      window.removeEventListener('scroll', handleScroll);
       window.removeEventListener('mousemove', handleMouseMove);
+      if (rafRef.current) cancelAnimationFrame(rafRef.current);
     };
   }, []);
 
   return (
-    <section ref={containerRef} className="relative h-screen w-full overflow-hidden bg-stone-900">
+    <section className="relative h-screen w-full overflow-hidden bg-stone-900">
       {HERO_SLIDES.map((slide, index) => (
         <div
           key={index}
           className={`absolute inset-0 transition-opacity duration-[2000ms] ease-in-out ${index === currentSlide ? 'opacity-100' : 'opacity-0'}`}
         >
-          {/* Parallax Background Image - GPU accelerated */}
+          {/* Background Image - mouse parallax only, no scroll movement */}
           <div
             className="absolute inset-0 z-0 scale-110"
             style={{
-              transform: `translate3d(${mousePos.x * -0.5}px, ${mousePos.y * -0.5 + scrollY * 0.3}px, 0)`,
+              transform: `translate3d(${mousePos.x * -0.5}px, ${mousePos.y * -0.5}px, 0)`,
               willChange: index === currentSlide ? 'transform' : 'auto',
             }}
           >
@@ -53,12 +58,11 @@ const Hero: React.FC = () => {
             />
           </div>
 
-          {/* Parallax Content Layers */}
+          {/* Content Layer - mouse parallax only */}
           <div
             className="absolute inset-0 z-20 flex flex-col items-center justify-center text-white px-6 text-center"
             style={{
-              transform: `translate(${mousePos.x}px, ${mousePos.y}px)`,
-              opacity: 1 - scrollY / 700
+              transform: `translate3d(${mousePos.x}px, ${mousePos.y}px, 0)`,
             }}
           >
             <div className="overflow-hidden">
@@ -71,10 +75,7 @@ const Hero: React.FC = () => {
                 {slide.title}
               </h1>
             </div>
-            <div
-              className="mt-16 h-32 w-px bg-gradient-to-b from-white to-transparent animate-pulse"
-              style={{ transform: `scaleY(${1 + scrollY * 0.002})` }}
-            />
+            <div className="mt-16 h-32 w-px bg-gradient-to-b from-white to-transparent animate-pulse" />
           </div>
         </div>
       ))}
