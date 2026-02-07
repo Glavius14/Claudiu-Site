@@ -1,14 +1,16 @@
 
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, Suspense, lazy } from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import MasonryGallery from './components/MasonryGallery';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
-import Lightbox from './components/Lightbox';
 import { Photo } from './types';
 import { ALBUMS, ALL_PHOTOS } from './constants';
+
+// Lazy load Lightbox - only loaded when user clicks a photo
+const Lightbox = lazy(() => import('./components/Lightbox'));
 
 const App: React.FC = () => {
   const [selectedPhoto, setSelectedPhoto] = useState<Photo | null>(null);
@@ -157,12 +159,18 @@ const App: React.FC = () => {
         )}
       </main>
       <Footer />
-      <Lightbox
-        photo={selectedPhoto}
-        allPhotos={ALL_PHOTOS}
-        onClose={() => setSelectedPhoto(null)}
-        onNavigate={(photo) => setSelectedPhoto(photo)}
-      />
+
+      {/* Lazy-loaded Lightbox with Suspense */}
+      <Suspense fallback={null}>
+        {selectedPhoto && (
+          <Lightbox
+            photo={selectedPhoto}
+            allPhotos={ALL_PHOTOS}
+            onClose={() => setSelectedPhoto(null)}
+            onNavigate={(photo) => setSelectedPhoto(photo)}
+          />
+        )}
+      </Suspense>
     </div>
   );
 };
