@@ -15,6 +15,7 @@ const Lightbox = lazy(() => import('./components/Lightbox'));
 const App: React.FC = () => {
   const [selectedPhoto, setSelectedPhoto] = useState<Photo | null>(null);
   const [currentView, setCurrentView] = useState<{ type: 'home' | 'album' | 'archive', id?: string }>({ type: 'home' });
+  const [visualPhotoOrder, setVisualPhotoOrder] = useState<string[]>([]);
   const [isNavigating, setIsNavigating] = useState(false);
   const cursorRef = useRef({ x: 0, y: 0 });
   const requestRef = useRef<number>(null);
@@ -153,7 +154,7 @@ const App: React.FC = () => {
           <>
             <Hero />
             <About />
-            <MasonryGallery photos={ALL_PHOTOS} onPhotoClick={handlePhotoClick} />
+            <MasonryGallery photos={ALL_PHOTOS} onPhotoClick={handlePhotoClick} onVisualOrderChange={setVisualPhotoOrder} />
             <Contact />
           </>
         )}
@@ -166,6 +167,7 @@ const App: React.FC = () => {
           <Lightbox
             photo={selectedPhoto}
             allPhotos={ALL_PHOTOS}
+            visualPhotoOrder={visualPhotoOrder}
             onClose={() => setSelectedPhoto(null)}
             onNavigate={(photo) => setSelectedPhoto(photo)}
           />
