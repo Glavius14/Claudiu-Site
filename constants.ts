@@ -77,7 +77,21 @@ export const STANDALONE_PHOTOS: Photo[] = [
   { id: "p15", url: "/images-optimized/_MG_9769-1200w.webp", title: "Captured Essence", category: "Portrait Series", date: "06.02.26" },
   { id: "p16", url: "/images-optimized/_MG_9804-1200w.webp", title: "Timeless Grace", category: "Fine Art Portrait", date: "06.02.26" },
   { id: "p17", url: "/images-optimized/_MG_9913-1200w.webp", title: "Serene Moment", category: "Portrait Series", date: "06.02.26" },
+  { id: "p18", url: "/images-optimized/WhatsApp Image 2026-02-18 at 9.55.35 AM-1200w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p19", url: "/images-optimized/WhatsApp Image 2026-02-18 at 9.55.36 AM (1)-800w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p20", url: "/images-optimized/WhatsApp Image 2026-02-18 at 9.55.36 AM-800w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p21", url: "/images-optimized/WhatsApp Image 2026-02-18 at 9.55.42 AM-800w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p22", url: "/images-optimized/WhatsApp Image 2026-02-18 at 9.56.21 AM-800w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p23", url: "/images-optimized/WhatsApp Image 2026-02-18 at 9.56.32 AM (1)-1200w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p24", url: "/images-optimized/WhatsApp Image 2026-02-18 at 9.56.32 AM-1200w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p25", url: "/images-optimized/_MG_0250-1200w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p26", url: "/images-optimized/_MG_0256-1200w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p27", url: "/images-optimized/_MG_0281-1200w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p28", url: "/images-optimized/_MG_0379-1200w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p29", url: "/images-optimized/_MG_0503-1200w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p30", url: "/images-optimized/_MG_0515-1200w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p31", url: "/images-optimized/_MG_0521-1200w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
+  { id: "p32", url: "/images-optimized/_MG_0560-1200w.webp", title: "New Portrait", category: "Latest Collection", date: "22.02.26" },
 ];
-
 // Combined array of all photos for masonry gallery
 export const ALL_PHOTOS: Photo[] = STANDALONE_PHOTOS;
