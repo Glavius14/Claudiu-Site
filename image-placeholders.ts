@@ -65,9 +65,58 @@ export const IMAGE_PLACEHOLDERS: Record<string, string> = {
   "_MG_9769.jpg": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAABwAwCdASoUABQAPx16sFO6qCSit+gDUCOJZQAAiOLU7qq8HoAA/RnytBpbrRBLQrAP2h4GTKjYKE4vAAA=",
   "_MG_9804.jpg": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACwBACdASoUABQAPzmGtlQ/qKSjMBgMA/AnCWMAwoAWGyMtX9VsnIICWuZgDxMAAP7YP+FtnL3SCZ9lifrbvskZhbtMQLfg4lAWzoAA",
   "_MG_9913.jpg": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAwAwCdASoUABQAPyl2tlOuJyUit/qoAcAlCWUAzBwrDEQmAP7hJkvLhAn6zFC53KvEr37sA59G0AOf/oIeWEUoAAA="
+  "_MG_1081.jpg": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAgCdASoUABQAPzmSu1gvKiWjqAqp4CcJaQAAPlfoAAD+7k9iVqxjABAAAA==",
+  "_MG_1085.jpg": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABwAwCdASoUABQAPzWCslO0KK+kMAwCgCaJZwDN/BZIjfgbkTAA/lRJyVIIPgnwmLA+HbEE1Qofxg23w6IAAA==",
+  "_MG_1109.jpg": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACQAwCdASoUABQAPzmSv1o+qaa1qAgD0CcJYwDA3BEcyr8TjQAAAP6c5W4yq7ZInE9Tkgd/bigX7csAAAA=",
+  "_MG_1110.jpg": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAABwAwCdASoUABQAPzmUwFm0qialKAgCkCcJZQDKABi33BoHDMgA/uzWNsKNPGkfQzzmCKhmuiQAAA==",
+  "_MG_1113.jpg": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAQAwCdASoUABQAPzmQvFgvKa2jqAqp4CcJZQDImBboXPgA/u1WnaHZO189RW0l2lm88yl5mAA=",
+  "_MG_1120.jpg": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAwCdASoUABQAPzmUwFm+qiajqAgD0CcJYwDGfBi5pxAA/utYSmQDbJNpD0EOxvWBmEPeANAAAA==",
+  "_MG_1126.jpg": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAAAQAwCdASoUABQAPzmWwlmvKqcjqAgB4CcJaQDPZBbHKIAA/u5Mlntm2VUBkgAA",
+  "_MG_1129.jpg": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAwCdASoUABQAPzmUwVmvKicjqAgB4CcJZwDOdBaoJQAA/uyB/EckzZcuYVcMIAAAAA==",
+  "_MG_1147.jpg": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAwCdASoUABQAPzmUwVm0qicjqAgCkCcJZwDIXBan4gAA/uyKgI98xKmfugAUSBToAA==",
+  "_MG_1151.jpg": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAwCdASoUABQAPzmWwVmvKqcjqAgB4CcJaQDLpBaoJQAA/uzOeARohqZD93ki6ZkAAA==",
+  "_MG_1160.jpg": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAwCdASoUABQAPzmIvFSvKS2jKA1R4CcJZwDE2Bc9TZAA/uxn/Foc6Aww6mbAYB4OuplCPTvdieDwAAA=",
+  "_MG_1179.jpg": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABwAwCdASoUABQAPzmSvFg+qiWqKAqr0CcJZwDKtBgHxvJlXoAA/uv6RJVaRmSGn4q6EkfWgBi/2qlihB0DsRAA",
+  "_MG_1215.jpg": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAwCdASoUABQAPzmUwFmvKiaqqAgB4CcJZwDN/BanwIAA/u1hlMF7+zCfFVdyQ4nQenBIJIAAAA==",
+  "_MG_1226.jpg": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAgCdASoUABQAPzmUv1o+qaaqqAgD0CcJZQAARXZ+AAD+7SEeDyNVqSF3Ve8XgmNNAAAA",
+  "_MG_1230.jpg": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAAAwAwCdASoUABQAPzmMwVa+qSejqAqr0CcJZQDO7BbqDhJgAP7iGlkH/80/wnYH1pQFUnOVvHq1TMUwAAAAAA==",
+  "_MG_1237.jpg": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAwCdASoUABQAPzV+t1O/qCUit/VYA/AmiWkAADqberfi/6tuAAD+400uzxlsloJNHtKy8CaBdeEAAAA=",
+  "_MG_1238.jpg": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAAAQAwCdASoUABQAPzmKulY+v6WksBgIA/AnCWkAAD47cAAA/uZKzNsUDW/13OnlzhufSVAAAAA=",
+  "_MG_1241.jpg": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADQAwCdASoUABQAPzmEulO/qKYisBgMA/AnCWUAAD0wjRTdCjBCUQAA/uRh2prSl4YmD+TQiYXBFMXZyv0R5dGAAAA=",
+  "_MG_1249.jpg": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAwCdASoUABQAPzmIu1O0v6aisBgMA/AnCWkAADtf+bzNQS+VgAD+4RTSioyNZRd+/vSqAqAAAAAA",
+  "_MG_1257.jpg": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAAAQAwCdASoUABQAPzmOvFWvP6YpMBgIA/AnCWkAAD473YAA/u0GG+OgMJoC/R1sfwqtWdadTLLp0PgA",
+  "_MG_1282.jpg": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAAAQAwCdASoUABQAPzmSu1ivKiWjqAqp4CcJZwDO7BbpDcAA/u3glVc3myy4VnJ/AAA=",
+  "_MG_1285.jpg": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAwCdASoUABQAPzmUwlmvKicqqAgB4CcJZwDL4BnKpaAA/u3gu+wfffRt5KuA/gAAAA==",
+  "_MG_1287.jpg": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAgCdASoUABQAPzmUwVmvKicqqAgB4CcJaQAAPfsHAAD+7hlWfvh/GZ+I3CwwAAA=",
+  "_MG_1289.jpg": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAQAwCdASoUABQAPzmEvlavN6YpMBgIAvAnCWcAADtmNOwA/u3XUmNBRhCypCnkbAZsk94A",
+  "_MG_1291.jpg": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAAAQAwCdASoUABQAPzmWw1ovKqekKAgB4CcJZwDH5BmLiQAA/u3cZk+vDTJKHAWAAAA=",
+  "_MG_1296.jpg": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAAAQAwCdASoUABQAPzmWw1o0qqekKAgCkCcJZwDDrBaq9IAA/u3Yp6vzMVpJnhw4F5/AAA==",
 };
 
 export function getPlaceholder(imageUrl: string): string {
+  // Extract filename from URL path
   const filename = imageUrl.split('/').pop() || '';
-  return IMAGE_PLACEHOLDERS[filename] || IMAGE_PLACEHOLDERS[Object.keys(IMAGE_PLACEHOLDERS)[0]];
+
+  // Normalize: remove size suffix (-1200w, -800w, etc.) and restore original extension
+  // Examples:
+  // "_MG_8993-1200w.webp" -> "_MG_8993.jpg"
+  // "WhatsApp Image 2026-02-18 at 9.55.35 AM-1200w.webp" -> "WhatsApp Image 2026-02-18 at 9.55.35 AM.jpeg"
+
+  let normalizedFilename = filename;
+
+  // Remove size suffix pattern: -NNNNw.webp
+  normalizedFilename = normalizedFilename.replace(/-\d+w\.webp$/, '');
+
+  // Add appropriate extension based on filename pattern
+  if (normalizedFilename.includes('WhatsApp') || normalizedFilename.includes('IMG-')) {
+    normalizedFilename += '.jpeg';
+  } else {
+    normalizedFilename += '.jpg';
+  }
+
+  // Look up placeholder
+  const placeholder = IMAGE_PLACEHOLDERS[normalizedFilename];
+
+  // Fallback to first placeholder if not found
+  return placeholder || IMAGE_PLACEHOLDERS[Object.keys(IMAGE_PLACEHOLDERS)[0]];
 }

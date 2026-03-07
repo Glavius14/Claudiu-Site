@@ -46,7 +46,7 @@ function reorderForColumnCount(photos: Photo[], cols: number): Photo[] {
 
 const MasonryGallery: React.FC<MasonryGalleryProps> = ({ photos, onPhotoClick, onVisualOrderChange }) => {
   const cols = useColumnCount();
-  const orderedPhotos = reorderForColumnCount(photos, cols);
+  const orderedPhotos = reorderForColumnCount([...photos].reverse(), cols);
   const containerRef = useRef<HTMLDivElement>(null);
   const prevOrderRef = useRef<string>('');
 
